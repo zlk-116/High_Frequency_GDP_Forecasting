@@ -1,80 +1,80 @@
-# 周度高频 GDP 预测与宏观跟踪
+# High-Frequency GDP Forecasting and Macro Tracking
 
-按周更新实际 GDP、名义 GDP 及相关宏观指标估算，整理为汇总工作簿和研究周报。跟踪范围包括增长、通胀、工业生产、消费和服务业。
+Weekly estimates of real GDP, nominal GDP, and related macroeconomic indicators, compiled into summary workbooks and research reports. Coverage includes growth, inflation, industrial production, consumption, and services.
 
-## 项目内容
+## Project Contents
 
-- 更新周度、月度数据，维护汇总表及历史修订记录。
-- 整理实际 GDP、名义 GDP、平减指数、CPI、PPI、工增及社零等估算结果。
-- 更新图表，撰写周报，归档各期工作簿与报告。
-- 将数据映射、公式检查、图表更新和报告生成步骤整理为可复用的自动化流程。
+- Update weekly and monthly data, summary tables, and historical revision records.
+- Compile estimates of real GDP, nominal GDP, the GDP deflator, CPI, PPI, industrial production, and retail sales.
+- Refresh charts, prepare weekly reports, and archive each reporting period's workbooks and reports.
+- Organize data mapping, formula checks, chart updates, and report generation into reusable automated workflows.
 
-## 历史回测
+## Historical Backtests
 
 ### CPI
 
-CPI 同比与环比的历史预测结果如下。蓝线为实际值，红线为模型预测值。
+Historical year-on-year and month-on-month CPI forecasts are shown below. Blue lines represent actual values; red lines represent model predictions.
 
-![CPI 同比历史回测，2019-01-19 至 2026-05-30](assets/cpi-yoy-history.jpg)
+![CPI year-on-year backtest, 2019-01-19 to 2026-05-30](assets/cpi-yoy-history.jpg)
 
-*同比：2019 年 1 月 19 日—2026 年 5 月 30 日。*
+*Year-on-year: January 19, 2019 to May 30, 2026.*
 
-![CPI 环比历史回测，2018-03-17 至 2026-05-30](assets/cpi-mom-history.jpg)
+![CPI month-on-month backtest, 2018-03-17 to 2026-05-30](assets/cpi-mom-history.jpg)
 
-*环比：2018 年 3 月 17 日—2026 年 5 月 30 日。*
+*Month-on-month: March 17, 2018 to May 30, 2026.*
 
-7 月 25 日版 CPI 预测报告还记录了以下滚动回测结果：
+The July 25 CPI forecast report also records the following rolling backtest results:
 
-| 最终预测序列 | 有效样本 | MAE（百分点） | RMSE（百分点） | 相关系数 |
+| Final forecast series | Valid observations | MAE (percentage points) | RMSE (percentage points) | Correlation |
 |---|---:|---:|---:|---:|
-| CPI 环比 | 487 周 | 0.3005 | 0.4107 | 0.5199 |
-| CPI 同比 | 435 周 | 0.3324 | 0.4686 | 0.9393 |
+| CPI month-on-month | 487 weeks | 0.3005 | 0.4107 | 0.5199 |
+| CPI year-on-year | 435 weeks | 0.3324 | 0.4686 | 0.9393 |
 
-表格摘自《CPI周度预测报告-0725》，其中环比样本覆盖 2017 年 3 月 4 日—2026 年 6 月 27 日。报告采用逐期滚动回测，指标统计覆盖已有实际参考值的预测周。上方图表为截至 5 月 30 日的历史版本，与表格的统计区间不同。
+The table is taken from the July 25 Weekly CPI Forecast Report. The month-on-month sample covers March 4, 2017 to June 27, 2026. Evaluation uses rolling backtests and includes forecast weeks with available actual reference values. The charts above are historical versions ending May 30 and cover different periods from the table.
 
 ### PPI
 
-全历史结果同时展示环比与同比预测，最近 104 周的结果另附逐周预测误差。
+Full-history results include both month-on-month and year-on-year forecasts. Results for the most recent 104 weeks also show weekly forecast errors.
 
-![PPI 全历史环比与同比回测](assets/ppi-full-history.jpg)
+![Full-history PPI month-on-month and year-on-year backtests](assets/ppi-full-history.jpg)
 
-![PPI 最近 104 周回测及预测误差](assets/ppi-recent-104-weeks.jpg)
+![Recent 104-week PPI backtests and forecast errors](assets/ppi-recent-104-weeks.jpg)
 
-以上为宏观跟踪项目中 CPI、PPI 两个价格模块的回测结果。
+These results cover the CPI and PPI price modules within the macro tracking project.
 
-## 周报示例
+## Weekly Report Example
 
-2026 年 7 月第四周，报告期为 7 月 20—26 日，数据观察截至 7 月 25 日。下表为该期报告对 7 月的同比估算。
+Fourth week of July 2026: reporting period July 20–26, with observations through July 25. The table shows that report's year-on-year estimates for July.
 
-| 指标 | 当期对7月的同比估算 |
+| Indicator | July year-on-year estimate |
 |---|---|
-| 实际 GDP | 4.59% |
-| 名义 GDP | 6.17% |
-| GDP 平减指数 | 1.54% |
+| Real GDP | 4.59% |
+| Nominal GDP | 6.17% |
+| GDP deflator | 1.54% |
 | CPI | 0.94% |
 | PPI | 3.82% |
-| 工业增加值 | 5.19% |
-| 社会消费品零售 | 1.31% |
-| 服务业生产指数 | 5.42% |
+| Industrial production | 5.19% |
+| Retail sales | 1.31% |
+| Services production index | 5.42% |
 
-![2026年7月宏观指标估算](assets/weekly-brief.png)
+![July 2026 macroeconomic estimates](assets/weekly-brief.png)
 
-当期实际 GDP 估算为 4.59%，名义 GDP 为 6.17%，平减指数为 1.54%。工业增加值和服务业生产指数分别为 5.19%、5.42%，社零为 1.31%。
+Real GDP is estimated at 4.59%, nominal GDP at 6.17%, and the GDP deflator at 1.54%. Industrial production and services production are estimated at 5.19% and 5.42%, respectively, with retail sales at 1.31%.
 
-价格方面，CPI 同比估算为 0.94%、环比为 0.35%；PPI 同比为 3.82%、环比为 -0.47%。
+CPI is estimated at 0.94% year-on-year and 0.35% month-on-month; PPI at 3.82% year-on-year and -0.47% month-on-month.
 
-[周报摘要与估算结果](docs/结果与检验.md)
+[Weekly report summary and estimates](docs/results.md)
 
-## 更新流程
+## Update Workflow
 
-来源数据更新 → 期间与口径检查 → 汇总工作簿更新 → 图表刷新 → 周报编写 → 分期归档。
+Source data update → period and definition checks → summary workbook update → chart refresh → weekly report → period archive.
 
-更新时检查来源缺失、公式错误和图表截止日期；历史数据修订随当期结果一并保存。
+Checks cover missing inputs, formula errors, and chart end dates. Historical revisions are saved with each reporting period's results.
 
-## 数据说明
+## Data Notes
 
-上述数值为 2026 年 7 月第四周文字报告中的模型估算。周度和月度估算按各自时间口径统计，历史修订随各期报告归档。
+Figures are model estimates from the fourth-week-of-July 2026 report. Weekly and monthly estimates follow their respective reporting periods, with historical revisions archived alongside each report.
 
-## 公开范围
+## Public Materials
 
-仅展示研究主题、历史结果图片与汇总统计。源码、信号公式、策略参数、调仓规则和原始数据文件不在本仓库中发布。
+This repository presents research topics, historical results charts, and summary statistics. Source code, signal formulas, strategy parameters, rebalancing rules, and raw data files are not published here.
